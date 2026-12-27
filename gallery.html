@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Maaz Ahmed Khan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <strong>Maaz Ahmed Khan</strong>
+        <nav><a href="index.html">Home</a><a href="about.html">About Me</a><a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Gallery</h1>
+            <p>My audio and video work: the calm sound and sight of nature.</p>
+        </section>
+        <section>
+            <h2>Audio: Birdsong</h2>
+            <p>“Birdsong: the melody that invites the sun to rise.”</p>
+            <p>This clip is about the peaceful mood of an early morning. Press play, lower the distractions and listen. It is set to loop, so it repeats until you pause it.</p>
+            <p><strong>How it works:</strong> the HTML <code>&lt;audio&gt;</code> element plays the file. <code>controls</code> shows the play, pause and volume buttons, and <code>loop</code> repeats it.</p>
+            <audio src="audio.mp3" controls loop></audio>
+        </section>
+        <section>
+            <h2>Video: Nature’s Beauty</h2>
+            <p>A walk through a quiet forest, with tall trees, soft light, green grass and colourful flowers. It reminds us to pause, breathe and notice life’s simple treasures.</p>
+            <p><strong>How it works:</strong> the <code>&lt;video&gt;</code> element plays the file, and the <code>poster</code> attribute shows a cover image before playback starts.</p>
+            <video src="video.mp4" controls loop poster="Capture.JPG"></video>
+        </section>
+    </main>
+    <footer>Maaz&trade; All rights reserved.</footer>
+</body>
+</html>

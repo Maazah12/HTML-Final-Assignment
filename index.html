@@ -3,33 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Final Assignment</title>
+    <title>HTML Final Assignment | Maaz Ahmed Khan</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <style>
-        .styled-hr{
-            border: 0;
-            height: 06px;
-            background-color: red;
-        }
-    </style>
-    <center><h1><u>HTML Final Assingment</u></h1></center>
-    <hr class="styled-hr">
-    <p style="color: white;">Saylani Web and Mobile Application Development</p>
-    <h2>What is your Name?</h2>
-    <p>My name is Maaz Ahmed Khan.</p>
-    <hr class="styled-hr">
-    <h3>What is your Qualification</h3>
-    <p>I am working as a frontend Developer in Saylani Mass IT Traning Center, also done some local as well as International Freelance projects.</p>
-    <hr class="styled-hr">
-    <h4>Why do you learn from saylani?</h4>
-    <p>Want to improve my theoretical and practical work from saylani because firstly it is free of cost and they focus more on practical work as compared to other Institutions.</p>
-    <hr class="styled-hr">
-    <h5>What's your Goal?</h5>
-    <p>Want to boost software exports of Pakistan through Software Exports to stablize economy and to share my knowledge and experience to others.</p><br>
-    <hr class="styled-hr">
-    <h3><a href="about.html">About Me</a></h3>
-    <h3><a href="contact.html">Wanted to connect with me?</a></h3>
+    <header>
+        <strong>Maaz Ahmed Khan</strong>
+        <nav><a href="index.html" aria-current="page">Home</a><a href="about.html">About Me</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img class="avatar" src="profile.jpg" alt="Maaz Ahmed Khan">
+            <h1>HTML Final Assignment</h1>
+            <p>Saylani Web and Mobile Application Development</p>
+            <a class="button" href="about.html">About me</a>
+            <a class="button ghost" href="contact.html">Connect with me</a>
+        </section>
+        <div class="grid">
+            <section><h2>What is your name?</h2><p>My name is Maaz Ahmed Khan.</p></section>
+            <section><h2>What is your qualification?</h2><p>I am working as a frontend developer at Saylani Mass IT Training Center and have also done some local and international freelance projects.</p></section>
+            <section><h2>Why do you learn from Saylani?</h2><p>I want to improve my theoretical and practical skills. Saylani is free of cost and focuses more on practical work than other institutions.</p></section>
+            <section><h2>What is your goal?</h2><p>I want to boost Pakistan’s software exports to help stabilise the economy, and to share my knowledge and experience with others.</p></section>
+        </div>
+    </main>
+    <footer>Maaz&trade; All rights reserved.</footer>
 </body>
 </html>

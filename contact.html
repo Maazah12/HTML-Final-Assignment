@@ -3,41 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact | Maaz Ahmed Khan</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <style>
-    .styled-hr{
-            border: 0;
-            height: 10px;
-            background-color: red;
-        }
-  </style>  
-  <h1><u>Contact Me:</u></h1>
-    <h1>Contact Form</h1>
-    <hr class="styled-hr">
-  <center><form>
-    <label for="firstName">FIRST NAME:</label>
-    <input type="text" id="firstName" name="firstName" placeholder="Type your first name"><br><br>
-    <label for="lastName">LAST NAME:</label>
-    <input type="text" id="lastName" name="lastName" placeholder="Type your last name"><br><br>
-    <label for="gender">GENDER:</label>
-    <input type="radio" id="male" name="gender" value="Male">
-    <label for="male">Male</label>
-    <input type="radio" id="female" name="gender" value="Female">
-    <label for="female">Female</label><br><br>
-    <input type="submit" value="submit form">
-  </form></center>
-  <hr class="styled-hr">
-  <p>feel free contact me on whatsapp:</p>
-  <p><a href="tel:+923472406529" style="color: greenyellow;">+92(347)-2406-529</a></p>
-  <p><a href="mailto:amaaz5315@gmail.com" style="color: greenyellow;">amaaz5315@gmail.com</a></p>
-  <p><i>House No 27/1, Street No 18 Malir Cantt Khairpur Line, Karachi :p</i></p>
-  <p>Maaz&trade;</p>
-  <p>All rights Reserved</p>
-  <hr class="styled-hr">
-  <h3><a href="about.html">Go to check my About Page</a></h3>
-  <h3><a href="index.html">Go back</a></h3>
+    <header>
+        <strong>Maaz Ahmed Khan</strong>
+        <nav><a href="index.html">Home</a><a href="about.html">About Me</a><a href="gallery.html">Gallery</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    </header>
+    <main>
+        <section class="hero"><h1>Contact Me</h1><p>Feel free to contact me on WhatsApp or by email.</p></section>
+        <section>
+            <h2>Contact form</h2>
+            <form>
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Type your first name" required>
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Type your last name" required>
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </fieldset>
+                <input class="button" type="submit" value="Submit form">
+            </form>
+        </section>
+        <section>
+            <h2>Reach me directly</h2>
+            <p>WhatsApp: <a href="https://wa.me/923472406529">+92 347 2406529</a></p>
+            <p>Email: <a href="mailto:amaaz5315@gmail.com">amaaz5315@gmail.com</a></p>
+            <address>Karachi, Pakistan</address>
+        </section>
+    </main>
+    <footer>Maaz&trade; All rights reserved.</footer>
 </body>
 </html>
