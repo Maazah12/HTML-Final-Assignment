@@ -1,7 +1,7 @@
-# Personal Portfolio Website: HTML and CSS Final Assignment
+# My Web Journey: HTML and CSS Final Assignment
 
 ## Description
-A responsive four-page portfolio for Maaz Ahmed Khan, built with HTML5 and CSS3 for the Saylani Web and Mobile Application Development course.
+A responsive four-page website about Maaz Ahmed Khan, built with HTML5 and CSS3 for the Saylani Web and Mobile Application Development course.
 
 ## Pages
 - **Home** (`index.html`): introduction, qualification, reason for joining and goal
